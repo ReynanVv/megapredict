@@ -1,0 +1,100 @@
+[
+  {
+    "year": 2019,
+    "contest": 2220,
+    "source": "https://www.youtube.com/watch?v=xdID7Ysb4w0",
+    "channel": "Jorgeshow",
+    "channel_id": "UClrLXT-mmP-3aVqnFbSnwFw",
+    "title": "Sorteio da Mega da Virada 2019 | 31/12/2019",
+    "official_caixa": false,
+    "duration_s": 264,
+    "window_s": [
+      0,
+      264
+    ]
+  },
+  {
+    "year": 2020,
+    "contest": 2330,
+    "source": "https://www.youtube.com/watch?v=DwRlXjVPB_k",
+    "channel": "Muito Além do JA",
+    "channel_id": "UCOVKYw1jIa8RnAmJINZo0mQ",
+    "title": "Íntegra do sorteio da Mega da Virada, com Luigi Baricelli (31/12/2020)",
+    "official_caixa": false,
+    "duration_s": 271,
+    "window_s": [
+      0,
+      271
+    ]
+  },
+  {
+    "year": 2021,
+    "contest": 2440,
+    "source": "https://www.youtube.com/watch?v=VbAAdbz3FTs",
+    "channel": "g1",
+    "channel_id": "UCaGmdJSSiR7fkh2A-c6emsA",
+    "title": "AO VIVO:  Sorteio da Mega da Virada l g1",
+    "official_caixa": false,
+    "duration_s": 2780,
+    "window_s": [
+      1720,
+      2120
+    ]
+  },
+  {
+    "year": 2022,
+    "contest": 2550,
+    "source": "https://www.youtube.com/watch?v=jSduk8pyYqQ",
+    "channel": "CAIXA",
+    "channel_id": "UCPbhr02AfVb2nd5pm12BxTw",
+    "title": "Loterias CAIXA | Mega da Virada 2022",
+    "official_caixa": true,
+    "duration_s": 345,
+    "window_s": [
+      0,
+      345
+    ]
+  },
+  {
+    "year": 2023,
+    "contest": 2670,
+    "source": "https://www.youtube.com/watch?v=nysOGBx6uK0",
+    "channel": "CAIXA",
+    "channel_id": "UCPbhr02AfVb2nd5pm12BxTw",
+    "title": "Loterias CAIXA | Mega da Virada | 31/12/2023",
+    "official_caixa": true,
+    "duration_s": 345,
+    "window_s": [
+      0,
+      345
+    ]
+  },
+  {
+    "year": 2024,
+    "contest": 2810,
+    "source": "https://www.youtube.com/watch?v=R5XIjk79jos",
+    "channel": "CAIXA",
+    "channel_id": "UCPbhr02AfVb2nd5pm12BxTw",
+    "title": "Mega da Virada 2024 - Sorteio ao vivo",
+    "official_caixa": true,
+    "duration_s": 1815,
+    "window_s": [
+      1450,
+      1800
+    ]
+  },
+  {
+    "year": 2025,
+    "contest": 2955,
+    "source": "https://www.youtube.com/watch?v=klSM-11AUzM",
+    "channel": "CAIXA",
+    "channel_id": "UCPbhr02AfVb2nd5pm12BxTw",
+    "title": "Loterias CAIXA | 01/01/2026",
+    "official_caixa": true,
+    "duration_s": 5855,
+    "window_s": [
+      3450,
+      4120
+    ]
+  }
+]
